@@ -1,0 +1,4307 @@
+{
+  "meta": {
+    "id": "gen_WRO_2021_Regular_Senior",
+    "name": "Tran_TuanMinh",
+    "title": "Tran_TuanMinh",
+    "course_name": "Robotics Giai đoạn 2",
+    "grade": "Grade 2",
+    "grade_level": "Grade 2",
+    "subject": "Robotics",
+    "category": "CUSTOM",
+    "topic": "",
+    "difficulty": "Medium",
+    "description": "",
+    "requirements": "",
+    "optimalBlocks": 10,
+    "worldId": "custom",
+    "challengeId": "custom",
+    "type": "question_template",
+    "version": "1.1.0",
+    "export_mode": "custom"
+  },
+  "question_data": {
+    "quest_id": "gen_WRO_2021_Regular_Senior",
+    "title": "Tran_TuanMinh",
+    "course_name": "Robotics Giai đoạn 2",
+    "grade_level": "Grade 2",
+    "subject": "Robotics",
+    "category": "CUSTOM",
+    "topic": "",
+    "difficulty": "Medium",
+    "question_type": "TEKY-ROBOT",
+    "core_skill": "",
+    "bloom_level": "CREATE",
+    "challenge_type": "SIMPLE",
+    "variant": "V1",
+    "exam_type": [
+      "practice"
+    ],
+    "description": "",
+    "requirements": "",
+    "optimalBlocks": 10,
+    "correct_answer": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" id=\"z~)T`%dp$T[(|(|$];3i\" x=\"120\" y=\"50\"><data>Main</data><next><block type=\"move_tank_for\" id=\"wfYyGHW=?;O?_8;$`C!x\"><field name=\"units\">PERCENT</field><field name=\"units2\">ROTATIONS</field><data>Main</data><value name=\"left\"><shadow type=\"math_number\" id=\"LsJ[`:+{)SqIwT|`97=G\"><field name=\"NUM\">20</field><data>Main</data></shadow></value><value name=\"right\"><shadow type=\"math_number\" id=\"/ckbwr(^qaCt.X`daIuS\"><field name=\"NUM\">20</field><data>Main</data></shadow></value><value name=\"duration\"><shadow type=\"math_number\" id=\"At*^;bfC/q,tIDE7,tvk\"><field name=\"NUM\">1</field><data>Main</data></shadow></value></block></next></block></xml>"
+  },
+  "question_config": {
+    "world_id": "custom",
+    "challenge_id": "custom",
+    "world_config": {
+      "worldName": "custom",
+      "options": {
+        "imageURL": "textures/maps/WRO/WRO-2021-Regular-Senior.jpg",
+        "groundType": "box",
+        "length": 100,
+        "width": 100,
+        "uScale": 1,
+        "vScale": 1,
+        "imageScale": 1,
+        "timer": "down",
+        "timerDuration": 120,
+        "timerEnd": "continue",
+        "wall": true,
+        "wallHeight": 7.7,
+        "wallThickness": 4.5,
+        "wallColor": "#1A1A1A",
+        "groundFriction": 1,
+        "wallFriction": 0.1,
+        "groundRestitution": 0,
+        "wallRestitution": 0.1,
+        "restartAnimationOnRun": false,
+        "objects": [
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              0,
+              -6,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -74,
+              39,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              10,
+              3,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              10,
+              -6,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              10,
+              3,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -75,
+              3,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              0,
+              -6,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              10,
+              -6,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -42,
+              -42,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              -45,
+              -90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              1,
+              1,
+              4
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#928b8bff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -2,
+              -31,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              45,
+              -90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              1,
+              1,
+              4
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#928b8bff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -42,
+              -30,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              -45,
+              -90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              1,
+              1,
+              4
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#928b8bff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -2,
+              -42,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              45,
+              -90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              1,
+              1,
+              4
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#928b8bff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -36,
+              0
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              40,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              29,
+              5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              21
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              2,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              -50,
+              11
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              45
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              4,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              13
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              35,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              14
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              32,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              15
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              29,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              16
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              25,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              17
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              21,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              18
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              17,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              19
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              20
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              9,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -29,
+              0.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -35,
+              -34,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -27,
+              0.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -29,
+              1.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -28,
+              1.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -28,
+              0.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -29,
+              2.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -33,
+              -33,
+              9.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -33,
+              -33,
+              6.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -13,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -13,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -13,
+              -33,
+              9.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -11,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -31,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -15,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -13,
+              -33,
+              6.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -33,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              5,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -35,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -8,
+              40,
+              4
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -66,
+              3,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -75,
+              3,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -75,
+              12,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              0,
+              40,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -74,
+              39,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -65,
+              40,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -66,
+              3,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -33,
+              -33,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#000000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -22,
+              -36,
+              2.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              40,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              70,
+              30,
+              6
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              18,
+              10,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              29,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              16,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#a1a1a1ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              29,
+              2
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              13,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#a1a1a1ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              29,
+              3
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              10,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#a1a1a1ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              69,
+              29,
+              4
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#a1a1a1ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              105,
+              15,
+              0.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              42,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#6b2b00ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              2
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              3
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              4
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              67,
+              39,
+              6
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              -10
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              15,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              70,
+              30,
+              3
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              17,
+              11,
+              5
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              65,
+              30,
+              3
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              -45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              18,
+              11,
+              5
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              64,
+              30,
+              6
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              -45,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              19,
+              10,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              12,
+              12
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              6
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              13,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              24,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              12,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              21,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              12,
+              9
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              18,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              12,
+              10
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              15,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              12,
+              11
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#e8e8e8ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              -23,
+              -38,
+              8
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              29,
+              9,
+              9
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ffffffff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              71,
+              -44,
+              17
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              180,
+              90,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              81,
+              -51,
+              31
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              9,
+              7,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              89,
+              -50,
+              11
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              -45
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              4,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              79,
+              -50,
+              10
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              23,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              79,
+              -50,
+              5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              23,
+              13,
+              9
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              80,
+              -44,
+              20
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              17,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              80,
+              -56,
+              20
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              17,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              71,
+              -50,
+              20
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              13,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              88,
+              -50,
+              20
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              13,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              80,
+              -50,
+              36
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              30,
+              135,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              88,
+              -56,
+              17
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              180,
+              90,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              71,
+              -56,
+              17
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              180,
+              90,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              88,
+              -44,
+              17
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              180,
+              90,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              82,
+              -50,
+              36
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              150,
+              45,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              82,
+              -53,
+              36
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              150,
+              130,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              79,
+              -53,
+              36
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              30,
+              60,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              79,
+              -50,
+              13
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              19,
+              13,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#ff0000ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              85,
+              -54,
+              25
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              150,
+              110,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              86,
+              -46,
+              25
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              150,
+              45,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              74,
+              -54,
+              25
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              30,
+              60,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              74,
+              -46,
+              25
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              30,
+              135,
+              -90
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              12,
+              1,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#be1919ff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "box",
+            "position": [
+              68,
+              15,
+              1
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              28,
+              16,
+              1
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#3458eaff",
+            "opacity": 1,
+            "imageType": "repeat",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              0,
+              3,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              0,
+              40,
+              4
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              0,
+              3,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -8,
+              40,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -66,
+              11,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "cylinder",
+            "position": [
+              -65,
+              40,
+              3.5
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              7,
+              2,
+              21
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#744401ff",
+            "opacity": 1,
+            "imageType": "cylinder",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -75,
+              12,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          },
+          {
+            "name": "",
+            "type": "sphere",
+            "position": [
+              -66,
+              11,
+              7
+            ],
+            "rotationMode": "degrees",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "animationMode": "none",
+            "animationKeys": [],
+            "size": [
+              6,
+              10,
+              10
+            ],
+            "modelURL": "",
+            "modelVariants": null,
+            "modelScale": 10,
+            "modelAnimation": "None",
+            "color": "#308830ff",
+            "opacity": 1,
+            "imageType": "sphere",
+            "imageURL": "",
+            "uScale": 1,
+            "vScale": 1,
+            "physicsOptions": "fixed",
+            "magnetic": false,
+            "laserDetection": null,
+            "ultrasonicDetection": null,
+            "receiveShadows": false,
+            "castShadows": false,
+            "isPickable": true
+          }
+        ],
+        "startPos": "center",
+        "startPosXYZStr": "-103,43,0",
+        "startRotStr": "180",
+        "startPosXYZ": [
+          -103,
+          43,
+          0
+        ],
+        "startRot": 180,
+        "arenaStartPosXYZ": null,
+        "arenaStartRot": null
+      }
+    },
+    "robot_config": {
+      "template": "singleFollower (Custom)",
+      "options": {
+        "name": "singleFollower (Custom)",
+        "shortDescription": "singleFollower (Custom)",
+        "longDescription": "<p>Custom robot created in the configurator.</p>",
+        "longerDescription": "<h3>#robot-dimensions#</h3><ul><li>#robot-wheelDiameter#: 5.6 cm</li><li>#robot-wheelSpacing#: 15.2 cm</li></ul><h3>#robot-actuators#</h3><ul><li>#robot-port# A : #robot-leftWheel#</li><li>#robot-port# B : #robot-rightWheel#</li><li>#robot-port# C : #robot-electromagnet#</li></ul><h3>#robot-sensors#</h3><ul><li>#robot-port# 1 : #robot-color#</li><li>#robot-port# 2 : #robot-ultrasonic#</li><li>#robot-port# 3 : #robot-gyro#</li><li>#robot-port# 4 : GPS</li><li>#robot-port# 5 : #robot-pen#</li></ul>",
+        "thumbnail": "",
+        "bodyHeight": 4,
+        "bodyWidth": 14,
+        "bodyLength": 16,
+        "wheels": true,
+        "wheelDiameter": 5.6,
+        "wheelWidth": 0.8,
+        "wheelToBodyOffset": 0.2,
+        "bodyEdgeToWheelCenterY": 1,
+        "bodyEdgeToWheelCenterZ": 2,
+        "bodyMass": 1000,
+        "wheelMass": 200,
+        "casterMass": 0,
+        "caster": true,
+        "wheelFriction": 10,
+        "bodyFriction": 0,
+        "casterFriction": 0,
+        "color": "#F09C0D",
+        "imageType": "all",
+        "imageURL": "",
+        "components": [
+          {
+            "type": "ColorSensor",
+            "position": [
+              0,
+              -1,
+              9
+            ],
+            "rotation": [
+              1.5707963267948966,
+              0,
+              0
+            ],
+            "options": null
+          },
+          {
+            "type": "UltrasonicSensor",
+            "position": [
+              0,
+              2.5,
+              8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "options": null
+          },
+          {
+            "type": "GyroSensor",
+            "position": [
+              0,
+              2.5,
+              2.5
+            ],
+            "options": null
+          },
+          {
+            "type": "GPSSensor",
+            "position": [
+              0,
+              2.5,
+              5
+            ],
+            "options": null
+          },
+          {
+            "type": "MagnetActuator",
+            "position": [
+              0,
+              -1,
+              3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "options": null
+          },
+          {
+            "type": "Pen",
+            "position": [
+              0,
+              0,
+              6
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "options": null
+          }
+        ],
+        "options": {
+          "sensors": []
+        },
+        "startPosXYZ": [
+          -103,
+          43,
+          0
+        ],
+        "startRot": 180,
+        "template": "singleFollower"
+      }
+    },
+    "rules": {
+      "timeLimit": 120,
+      "maxScore": 100,
+      "autoFinishOnComplete": false,
+      "objectives": []
+    },
+    "blockly_xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" id=\"z~)T`%dp$T[(|(|$];3i\" x=\"120\" y=\"50\"><data>Main</data><next><block type=\"move_tank_for\" id=\"wfYyGHW=?;O?_8;$`C!x\"><field name=\"units\">PERCENT</field><field name=\"units2\">ROTATIONS</field><data>Main</data><value name=\"left\"><shadow type=\"math_number\" id=\"LsJ[`:+{)SqIwT|`97=G\"><field name=\"NUM\">20</field><data>Main</data></shadow></value><value name=\"right\"><shadow type=\"math_number\" id=\"/ckbwr(^qaCt.X`daIuS\"><field name=\"NUM\">20</field><data>Main</data></shadow></value><value name=\"duration\"><shadow type=\"math_number\" id=\"At*^;bfC/q,tIDE7,tvk\"><field name=\"NUM\">1</field><data>Main</data></shadow></value></block></next></block></xml>",
+    "solution_xml": "",
+    "python_code": {
+      "main.py": ""
+    },
+    "python_modified": false
+  }
+}
